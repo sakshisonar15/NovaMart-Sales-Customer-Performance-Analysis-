@@ -31,9 +31,9 @@ The main objective of this project is to analyze retail sales performance, under
 💡 Key Insights
 
 This dashboard helps understand sales trends, customer performance, and important business metrics to support data-driven decisions.
+## 🖼️ Dashboard Preview
 
-🖼️ Dashboard Preview
-![NovaMart Dashboard](<NovaMart-Dashboard.png>)
+![NovaMart Dashboard](NovaMart%20Dashboard.png)
 
 🏁 Conclusion
 
